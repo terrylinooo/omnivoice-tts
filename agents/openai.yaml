@@ -1,0 +1,5 @@
+interface:
+  display_name: "OmniVoice TTS (local, non-commercial)"
+  short_description: "Read lines in 646 languages with an automatic, designed or cloned voice, locally with OmniVoice"
+policy:
+  allow_implicit_invocation: true
